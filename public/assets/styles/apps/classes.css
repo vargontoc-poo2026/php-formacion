@@ -1,0 +1,169 @@
+/* ============================================================
+   App · Clases
+   Listado de sesiones, detalle y archivos. La base compartida
+   vive en /assets/styles/global.css.
+   ============================================================ */
+
+.lista-clases {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 12px;
+    margin: 20px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.lista-clases a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 13px 16px;
+    border: 1px solid var(--border-soft);
+    border-radius: 10px;
+    background-color: var(--surface-alt);
+    color: var(--navy);
+    font-weight: 600;
+    text-decoration: none;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.lista-clases a::before {
+    content: "▸";
+    color: var(--green);
+}
+
+.lista-clases a::after {
+    content: "→";
+    color: var(--green);
+    font-weight: 700;
+}
+
+.lista-clases a:hover {
+    border-color: var(--green);
+    background-color: #ffffff;
+    box-shadow: var(--sombra-hover);
+    transform: translateY(-1px);
+}
+
+/* ---------- Detalle de clase ---------- */
+
+.nav-volver {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    margin-bottom: 1.1rem;
+    color: var(--muted);
+    font-size: 13.5px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.nav-volver::before {
+    content: "←";
+}
+
+.nav-volver:hover {
+    color: var(--green-dark);
+}
+
+.bloque {
+    margin-top: 18px;
+    padding: 18px 20px;
+    border: 1px solid var(--border-soft);
+    border-radius: 10px;
+    background-color: var(--surface-alt);
+}
+
+.bloque h2 {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    margin-top: 0;
+    font-size: 1.02rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.bloque h2::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 2px;
+    background-color: var(--green);
+}
+
+.lista-archivos {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 12px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.lista-archivos a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radio-sm);
+    background-color: #ffffff;
+    color: var(--navy);
+    text-decoration: none;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.lista-archivos a:hover {
+    border-color: var(--green);
+    box-shadow: 0 4px 12px rgba(18, 51, 69, 0.07);
+    transform: translateY(-1px);
+}
+
+.archivo__icono {
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    border: 1px solid var(--green-soft);
+    border-radius: var(--radio-sm);
+    background-color: var(--green-tint);
+    color: var(--green-dark);
+    font-family: var(--fuente-mono);
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.archivo__texto {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+}
+
+.archivo__titulo {
+    color: var(--navy);
+    font-size: 14.5px;
+    font-weight: 700;
+}
+
+.archivo__descripcion {
+    color: var(--muted);
+    font-size: 12.5px;
+    line-height: 1.45;
+}
+
+.archivo__ext {
+    padding: 2px 7px;
+    border: 1px solid var(--border-soft);
+    border-radius: 999px;
+    background-color: var(--surface-alt);
+    color: var(--muted);
+    font-family: var(--fuente);
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+}

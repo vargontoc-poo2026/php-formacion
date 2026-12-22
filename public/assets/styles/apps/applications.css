@@ -1,0 +1,75 @@
+/* ============================================================
+   App · Aplicaciones
+   Tarjetas de aplicación con título y descripción. La base
+   compartida vive en /assets/styles/global.css.
+   ============================================================ */
+
+.apps-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 16px;
+    margin: 20px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.app-card {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    height: 100%;
+    padding: 20px;
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radio);
+    background-color: var(--surface);
+    box-shadow: 0 2px 8px rgba(18, 51, 69, 0.04);
+    color: var(--text);
+    text-decoration: none;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.app-card:hover {
+    border-color: var(--green);
+    box-shadow: var(--sombra);
+    color: var(--text);
+    transform: translateY(-2px);
+}
+
+.app-card__icono {
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    margin-bottom: 4px;
+    border: 1px solid var(--green-soft);
+    border-radius: 10px;
+    background-color: var(--green-tint);
+    color: var(--green-dark);
+    font-family: var(--fuente-mono);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.app-card__titulo {
+    color: var(--navy);
+    font-family: var(--fuente-titulo);
+    font-size: 1.08rem;
+    font-weight: 900;
+    line-height: 1.3;
+}
+
+.app-card__descripcion {
+    color: var(--muted);
+    font-size: 13.5px;
+}
+
+.app-card__flecha {
+    margin-top: auto;
+    padding-top: 12px;
+    color: var(--green);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+

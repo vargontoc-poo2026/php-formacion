@@ -1,0 +1,52 @@
+/* ============================================================
+   App · Inicio (home)
+   Estilos específicos de la portada. La base compartida vive en
+   /assets/styles/global.css.
+   ============================================================ */
+
+.opciones {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.opcion {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 18px;
+    border: 1px solid var(--border-soft);
+    border-radius: 10px;
+    background-color: var(--surface-alt);
+    color: var(--text);
+    text-decoration: none;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.opcion:hover {
+    border-color: var(--green);
+    box-shadow: var(--sombra-hover);
+    color: var(--text);
+    transform: translateY(-2px);
+}
+
+.opcion__titulo {
+    font-family: var(--fuente-titulo);
+    font-size: 1.03rem;
+    font-weight: 900;
+    color: var(--navy);
+}
+
+.opcion__texto {
+    color: var(--muted);
+    font-size: 13.5px;
+}
+
+.opcion__flecha {
+    margin-top: auto;
+    padding-top: 8px;
+    color: var(--green);
+    font-size: 13px;
+    font-weight: 700;
+}
