@@ -2,7 +2,7 @@
 
 <span class="eyebrow">Clase</span>
 <h1><?= e($title ?? $className ?? 'Clase') ?></h1>
-<p class="lead">Contenido disponible para esta sesión.</p>
+<p class="lead">Ejercicios y teoria para este bloque de clase..</p>
 
 <?php foreach ($contents as $category => $entries): ?>
     <section class="bloque">
