@@ -2,6 +2,8 @@
 
 declare(strict_types=1);
 
+require_once __DIR__ . '/../config/constants.php';
+
 const RESERVE_RULES = [
     'cliente' => [
         'label' => 'Nombre y apellidos',
@@ -21,18 +23,18 @@ const RESERVE_RULES = [
     ],
     'comensales' => [
         'label' => 'Número de comensales',
-        'rules' => ['required', 'int', 'between:1,15'],
+        'rules' => ['required', 'int', 'between:1,12'],
     ],
     F_HORA_RESERVA => [
-        'label' => 'Género favorito',
+        'label' => 'Hora',
         'rules' => ['required', 'in:T1,T2,T3,T4,T5,T6,T7,T8,T9,T10'],
     ],
     F_ZONA => [
-        'label' => 'Hora',
+        'label' => 'Zona preferida',
         'rules' => ['required', 'in:IN,OUT'],
     ],
     'comentario' => [
-        'label' => 'Recomendación',
+        'label' => 'Peticiones especiales o alergias',
         'rules' => ['max:500'],
     ],
 ];

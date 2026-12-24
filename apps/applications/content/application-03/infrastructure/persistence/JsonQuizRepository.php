@@ -30,7 +30,7 @@ final class JsonQuizRepository implements QuizRepository
     public function findById(string $id): ?Quiz
     {
         foreach ($this->findAll() as $quiz) {
-            if ($quiz::getId() === $id) {
+            if ($quiz->getId() === $id) {
                 return $quiz;
             }
         }

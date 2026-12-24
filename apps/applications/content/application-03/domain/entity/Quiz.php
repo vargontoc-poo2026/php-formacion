@@ -13,8 +13,24 @@ class Quiz
         private readonly array $questions
     ) {}
 
-    public function  title(): string
+    public function getId(): string
+    {
+        return $this->id;
+    }
+
+    public function title(): string
     {
         return $this->title;
+    }
+
+    public function description(): string
+    {
+        return $this->description;
+    }
+
+    /** @return Question[] */
+    public function questions(): array
+    {
+        return $this->questions;
     }
 }

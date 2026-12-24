@@ -19,7 +19,7 @@ final readonly class QuizController
     {
         $q = $this->list->execute();
 
-        View::render('apps/aplicaciones/application-03/presentation/views/index', [
+        View::render('apps/applications/content/application-03/presentation/views/index', [
             'title' => 'QuizLab - Cuestionarios',
             'quizes' => $q
         ]);
@@ -37,7 +37,7 @@ final readonly class QuizController
         }
 
 
-        View::render('apps/aplicaciones/application-03/presentation/views/quiz', [
+        View::render('apps/applications/content/application-03/presentation/views/quiz', [
             'title' => $q->title(),
             'quiz' => $q
         ]);
