@@ -4,19 +4,23 @@ class Contacto
 {
 
     function __construct(
-        public readonly string $name,
-        public readonly string $apellido,
-        public readonly string $email,
-        public readonly ?string $telefono = null
-    ) {}
+        public  string $name,
+        public  string $apellido,
+        public  string $email,
+        public  ?string $telefono = null
+    ) {
+        if (trim($name) === '')
+            throw new RuntimeException('Nombre no puede ser vacio');
+        if (trim($apellido) === '')
+            throw new RuntimeException('Apellido no puede ser vacio');
+        if (trim($email) === '' || !str_ends_with($email, '@mail.es'))
+            throw new RuntimeException('Email no puede ser vacio y deber terminar en "@mail.es"');
+    }
 }
 
 
 $marcos = new Contacto(
-    email: 'marcos@mail.com',
+    email: 'marcos@mail.es',
     apellido: 'Gil',
     name: 'Marcos'
 );
-
-echo "{$marcos->name} {$marcos->apellido} <br>";
-echo $marcos->telefono ?? 'Sin teléfono';

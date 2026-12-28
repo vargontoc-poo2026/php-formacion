@@ -36,7 +36,8 @@ return  [
     "clase-07" => [
         "title" => "Clase 07 - Objetos",
         "ejercicios" => [
-            ['title' => 'Clase Contacto', 'descripción' => 'Crear objeto contacto', 'entry' => 'ej01-contacto.php']
+            ['title' => 'Clase Contacto', 'descripción' => 'Crear objeto contacto', 'entry' => 'ej01-contacto.php'],
+            ['title' => 'Agenda', 'descripcion' => 'Pequeño formulario para crear un array de objetos', 'entry' => 'ej02-agenda.php']
         ],
         "teoria" => []
     ]
