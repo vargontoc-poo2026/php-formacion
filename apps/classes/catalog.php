@@ -23,7 +23,8 @@ return  [
         ]],
         'teoria' => []
     ],
-    // Clase 02
+    // Clase 021
+
     // Clase 06
     'clase-06' => [
         'title' => 'Clase 06 - Sesiones y seguridad',
@@ -31,5 +32,12 @@ return  [
         'teoria' => [
             ['title' => 'Login', 'description' => 'Sistema login', 'entry' => 'login/login.php']
         ]
+    ],
+    "clase-07" => [
+        "title" => "Clase 07 - Objetos",
+        "ejercicios" => [
+            ['title' => 'Clase Contacto', 'descripción' => 'Crear objeto contacto', 'entry' => 'ej01-contacto.php']
+        ],
+        "teoria" => []
     ]
 ];
