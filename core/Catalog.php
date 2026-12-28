@@ -9,6 +9,7 @@ final class Catalog
     {
         $catalogs = [
             'clases' => BASE_PATH . '/apps/classes/catalog.php',
+            'practicas' => BASE_PATH . '/apps/practices/catalog.php',
             'aplicaciones' => BASE_PATH . '/apps/applications/catalog.php'
         ];
 
