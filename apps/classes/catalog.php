@@ -33,11 +33,10 @@ return  [
             ['title' => 'Login', 'description' => 'Sistema login', 'entry' => 'login/login.php']
         ]
     ],
-    "clase-07" => [
-        "title" => "Clase 07 - Objetos",
+    "clase-17" => [
+        "title" => "Clase 17 - Clases y Objetos",
         "ejercicios" => [
-            ['title' => 'Clase Contacto', 'descripción' => 'Crear objeto contacto', 'entry' => 'ej01-contacto.php'],
-            ['title' => 'Agenda', 'descripcion' => 'Pequeño formulario para crear un array de objetos', 'entry' => 'ej02-agenda.php']
+            ['title' => 'Agenda', 'descripción' => 'Crear una pequeña agenda para registrar contactos y un filtro', 'entry' => 'agenda/index.php'],
         ],
         "teoria" => []
     ]
